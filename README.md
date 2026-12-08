@@ -26,17 +26,8 @@ Besides programming, I like to play games, read, watch anime, and build electron
 
 ---
 
-## GitHub Stats
-
 ### Profile Overview
 [![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Swishhyy&theme=default)](https://github.com/Swishhyy)
 
-### Repositories by Language
-[![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Swishhyy&theme=default)](https://github.com/Swishhyy) 
----
 
-## Visitor Count
-[![Visitor Count](https://profile-counter.glitch.me/Swishhyy/count.svg)](https://github.com/Swishhyy)
-
----
 
